@@ -175,6 +175,8 @@ testing effort, not as an exact test count:
 
 Branch coverage, by comparison, can be satisfied with fewer tests still, which is
 one reason [100% branch coverage can still miss faults](https://github.com/jagreehal/100-percent-test-coverage-is-false-hope).
+Generated inputs miss boundaries too, as
+[property-based testing, explained](https://github.com/jagreehal/property-based-testing-explained) shows.
 
 ### What costs a point
 
